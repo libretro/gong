@@ -1,5 +1,7 @@
+GCC ?= gcc
+
 gong.so: gong.c
-	gcc \
+	$(GCC) \
 		-std=c99 \
 		-pedantic \
 		-Wall \
